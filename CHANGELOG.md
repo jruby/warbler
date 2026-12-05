@@ -1,3 +1,6 @@
+## 2.1.3
+- #584, #655: chore: move boot classes out of the default package
+
 ## 2.1.2
 
 - #649: fix: further improve isolation of warbled jars/wars from host bundler configuration
