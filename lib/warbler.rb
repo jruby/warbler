@@ -5,6 +5,8 @@
 # See the file LICENSE.txt for details.
 #++
 
+require_relative "warbler/ruby_engine_check"
+
 # Warbler is a lightweight, flexible, Rake-based system for packaging
 # your Ruby applications into .jar or .war files.
 module Warbler

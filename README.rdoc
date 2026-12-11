@@ -20,6 +20,12 @@ For running wars with specific Java web servers, consult {JRuby-Rack compatibili
 to decide which JRuby-Rack version you may need to use. While warbler is compatible with multiple jruyb-rackversions, it does not
 know your target webserver, so you may need to further restrict your JRuby-Rack version
 
+Warbler itself must be run with JRuby. Building archives with CRuby or another
+Ruby engine is unsupported: Bundler and RubyGems resolve gem platforms for the
+build Ruby, so a CRuby build can package native extensions that will not run
+in the archived JRuby runtime. Warbler emits a warning when it is loaded under
+a Ruby engine other than JRuby.
+
 == Getting Started
 
 1. Install the gem: <tt>gem install warbler</tt>.
