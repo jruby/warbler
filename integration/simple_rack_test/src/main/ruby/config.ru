@@ -1,1 +1,1 @@
-run lambda {|env| [200, {'Content-Type' => 'text/html'}, 'Hello, World']}
+run lambda {|env| [200, {'content-type' => 'text/html'}, ['Hello, World']]}

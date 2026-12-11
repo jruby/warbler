@@ -272,7 +272,7 @@ If your app isn't working or starting up correctly:
     An exception happened during JRuby-Rack startup
     no such file to load -- rack/chunked
    You are trying to use Rack 3.x with a JRuby-Rack version that does not yet support Rack 3. Try upgrading to a compatible
-   JRuby-Rack version, or lock rack at a compatibile version with <tt>gem 'rack', '~> 2.2.0'</tt>. Note that Rack `2.2` requires Rails < `8.1`.
+   JRuby-Rack version, or lock rack at a compatibile version with <tt>gem 'rack', '~> 2.2.0'</tt>.
 
 -  <b>Rack missing at runtime</b>
     org.jruby.exceptions.LoadError: (LoadError) cannot load such file -- rack
